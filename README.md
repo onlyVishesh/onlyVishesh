@@ -5,15 +5,15 @@
 </h2>
 -->
 
-
 <p align="center">
-  <a href="https://github.com/onlyVishesh"><img src="https://readme-typing-svg.herokuapp.com/?lines=Self%20Taught%20Programmer;Front%20End%20Developer;1.5%2B%20years%20of%20coding%20experience;Always%20learning%20new%20things&center=true&width=380&height=45"></a>
+  <a href="https://github.com/onlyVishesh"><img src="https://readme-typing-svg.herokuapp.com/?lines=Self%20Taught%20Programmer;Front%20End%20Developer;MERN%20Developer;Back%20End%20Developer;2%2B%20years%20of%20coding%20experience;Always%20learning%20new%20things&center=true&width=380&height=45"></a>
 </p>
 
 <a href="https://komarev.com/ghpvc/?username=onlyVishesh">
   <img align="right" src="https://komarev.com/ghpvc/?username=onlyVishesh&label=Visitors&color=0e75b6&style=flat" alt="Profile visitor" />
 </a>
 </br>
+
 
  <!-- [![wakatime](https://wakatime.com/badge/user/eebb3dd8-d9b2-40de-9b88-6fd6cac99dbc.svg)](https://wakatime.com/@eebb3dd8-d9b2-40de-9b88-6fd6cac99dbc) -->
 
@@ -67,18 +67,24 @@
 <!-- About Section -->
 
  # About me
- 
-<p>
- <img align="right" width="350" src="/assets/programmer.gif" alt="Coding gif" />
-  
- ✌️ &emsp; Enjoy to do programming and sharing knowledge<br/><br/>
- ❤️ &emsp; Love to writing code and learning new features<br/><br/>
- 🔭 &emsp; I’m currently learning **Web Development** and you can Ask me about **WebD & Python**<br/><br/>
- 📧 &emsp; Reach me anytime: Visheshmaurya14@gmail.com<br/><br/>
- 💬 &emsp; Ask me about anything [Here](https://github.com/onlyVishesh/onlyVishesh/issues)
- 
+<div style="display: flex; flex-wrap: wrap; align-items: flex-start;">
+  <div style="flex: 1; min-width: 300px;">
+    <p>
+      ✌️ &emsp; Enjoy doing programming and sharing knowledge<br/><br/>
+      ❤️ &emsp; Love writing code and learning new features<br/><br/>
+      🔭 &emsp; I’m currently learning <strong>Web Development</strong> and you can ask me about <strong>WebD & Python</strong><br/><br/>
+      📧 &emsp; Reach me anytime: Visheshmaurya14@gmail.com<br/><br/>
+      💬 &emsp; Ask me about anything <a href="https://github.com/onlyVishesh/onlyVishesh/issues">Here</a>
+    </p>
+  </div>
+  <div style="display: flex; flex: 1; min-width: 300px; text-align: center;">
+    <img src="https://github.com/user-attachments/assets/0725f577-0d6e-47c7-8926-a0fe9335fa00" alt="Coding gif" style="max-width: 100%; height: auto;" />
+  </div>
+</div>
 
-</p>
+
+
+
 
 <br/>
 <br/>
