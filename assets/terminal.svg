@@ -2,7 +2,7 @@
   <defs>
     <style>
       
-      .bg { fill: #0d1117; }
+      .bg { fill: #000000; }
       .bar { fill: #161b22; }
       .dot-r { fill: #ff5f56; }
       .dot-y { fill: #ffbd2e; }
@@ -23,13 +23,13 @@
   <g class="txt" transform="translate(20, 65)">
     <g class="l0">
   <text y="0"><tspan class="prompt">/home $</tspan> <tspan class="cmd">whoami</tspan></text>
-  <rect x="70" y="-14" width="400" height="18" fill="#0d1117" class="c0"/>
+  <rect x="70" y="-14" width="400" height="18" fill="#000000" class="c0"/>
   <rect x="70" y="-13" width="8" height="16" fill="#c9d1d9" class="cr0"/>
 </g>
   <text y="24" class="out o0_0">onlyVishesh</text>
 <g class="l1">
   <text y="48"><tspan class="prompt">/home $</tspan> <tspan class="cmd">cat about.txt</tspan></text>
-  <rect x="70" y="34" width="400" height="18" fill="#0d1117" class="c1"/>
+  <rect x="70" y="34" width="400" height="18" fill="#000000" class="c1"/>
   <rect x="70" y="35" width="8" height="16" fill="#c9d1d9" class="cr1"/>
 </g>
   <text y="72" class="out o1_0">Full-Stack Software Engineer | AI Integrator | Open Source Contributor</text>
@@ -37,30 +37,30 @@
   <text y="120" class="out o1_2">Core Maintainer @FOSSCU | Open Source Lover</text>
 <g class="l2">
   <text y="144"><tspan class="prompt">/home $</tspan> <tspan class="cmd">cd ~/projects</tspan></text>
-  <rect x="70" y="130" width="400" height="18" fill="#0d1117" class="c2"/>
+  <rect x="70" y="130" width="400" height="18" fill="#000000" class="c2"/>
   <rect x="70" y="131" width="8" height="16" fill="#c9d1d9" class="cr2"/>
 </g>
 <g class="l3">
   <text y="176"><tspan class="prompt">/home/projects $</tspan> <tspan class="cmd">ls</tspan></text>
-  <rect x="145" y="162" width="400" height="18" fill="#0d1117" class="c3"/>
+  <rect x="145" y="162" width="400" height="18" fill="#000000" class="c3"/>
   <rect x="145" y="163" width="8" height="16" fill="#c9d1d9" class="cr3"/>
 </g>
   <text y="200" class="out o3_0">Agentic-Workflows  United-Air  Devroot</text>
 <g class="l4">
   <text y="224"><tspan class="prompt">/home $</tspan> <tspan class="cmd">github-stats --user onlyVishesh</tspan></text>
-  <rect x="70" y="210" width="400" height="18" fill="#0d1117" class="c4"/>
+  <rect x="70" y="210" width="400" height="18" fill="#000000" class="c4"/>
   <rect x="70" y="211" width="8" height="16" fill="#c9d1d9" class="cr4"/>
 </g>
   <text y="248" class="out o4_0">⭐ 2000+ Total Contributors</text>
 <g class="l5">
   <text y="272"><tspan class="prompt">/home $</tspan> <tspan class="cmd">cd ~/connect &amp;&amp; cat connect.txt</tspan></text>
-  <rect x="70" y="258" width="400" height="18" fill="#0d1117" class="c5"/>
+  <rect x="70" y="258" width="400" height="18" fill="#000000" class="c5"/>
   <rect x="70" y="259" width="8" height="16" fill="#c9d1d9" class="cr5"/>
 </g>
   <text y="296" class="out o5_0">🔗 Connect: github.com/onlyVishesh</text>
 <g class="l6">
   <text y="320"><tspan class="prompt">/home/connect $</tspan> <tspan class="cmd">cd .. &amp;&amp; clear</tspan></text>
-  <rect x="140" y="306" width="400" height="18" fill="#0d1117" class="c6"/>
+  <rect x="140" y="306" width="400" height="18" fill="#000000" class="c6"/>
   <rect x="140" y="307" width="8" height="16" fill="#c9d1d9" class="cr6"/>
 </g>
   </g>
