@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="450" viewBox="0 0 700 450">
+  <defs>
+    <style>
+      
+      .bg { fill: #0d1117; }
+      .bar { fill: #161b22; }
+      .dot-r { fill: #ff5f56; }
+      .dot-y { fill: #ffbd2e; }
+      .dot-g { fill: #27c93f; }
+      .txt { font-family: 'JetBrains Mono', 'Fira Code', 'Courier New', monospace; font-size: 14px; font-weight: 500; fill: #c9d1d9; }
+      .prompt { fill: #2ea043; font-weight: bold; }
+      .cmd { fill: #c9d1d9; font-weight: bold; }
+      .out { fill: #8b949e; }
+      .star { fill: #f8d866; }
+@keyframes app0 { 0%, 3.57% { opacity: 0; } 3.67%, 99% { opacity: 1; } 100% { opacity: 0; } }.l0 { animation: app0 14.0s infinite; }@keyframes cov0 { 0%, 3.57% { transform: translateX(0); } 7.14%, 100% { transform: translateX(50.400000000000006px); } }.c0 { animation: cov0 14.0s steps(6, end) infinite; }@keyframes cur0 { 0%, 3.57% { opacity: 0; } 3.67%, 8.57% { opacity: 1; } 8.67%, 100% { opacity: 0; } }.cr0 { animation: cov0 14.0s steps(6, end) infinite, cur0 14.0s infinite; }@keyframes out0_0 { 0%, 8.57% { opacity: 0; } 8.67%, 99% { opacity: 1; } 100% { opacity: 0; } }.o0_0 { animation: out0_0 14.0s infinite; }@keyframes app1 { 0%, 12.14% { opacity: 0; } 12.24%, 99% { opacity: 1; } 100% { opacity: 0; } }.l1 { animation: app1 14.0s infinite; }@keyframes cov1 { 0%, 12.14% { transform: translateX(0); } 18.21%, 100% { transform: translateX(109.2px); } }.c1 { animation: cov1 14.0s steps(13, end) infinite; }@keyframes cur1 { 0%, 12.14% { opacity: 0; } 12.24%, 19.64% { opacity: 1; } 19.740000000000002%, 100% { opacity: 0; } }.cr1 { animation: cov1 14.0s steps(13, end) infinite, cur1 14.0s infinite; }@keyframes out1_0 { 0%, 19.64% { opacity: 0; } 19.740000000000002%, 99% { opacity: 1; } 100% { opacity: 0; } }.o1_0 { animation: out1_0 14.0s infinite; }@keyframes out1_1 { 0%, 21.79% { opacity: 0; } 21.89%, 99% { opacity: 1; } 100% { opacity: 0; } }.o1_1 { animation: out1_1 14.0s infinite; }@keyframes out1_2 { 0%, 23.93% { opacity: 0; } 24.03%, 99% { opacity: 1; } 100% { opacity: 0; } }.o1_2 { animation: out1_2 14.0s infinite; }@keyframes app2 { 0%, 27.5% { opacity: 0; } 27.6%, 99% { opacity: 1; } 100% { opacity: 0; } }.l2 { animation: app2 14.0s infinite; }@keyframes cov2 { 0%, 27.5% { transform: translateX(0); } 33.57%, 100% { transform: translateX(109.2px); } }.c2 { animation: cov2 14.0s steps(13, end) infinite; }@keyframes cur2 { 0%, 27.5% { opacity: 0; } 27.6%, 37.86% { opacity: 1; } 37.96%, 100% { opacity: 0; } }.cr2 { animation: cov2 14.0s steps(13, end) infinite, cur2 14.0s infinite; }@keyframes app3 { 0%, 36.43% { opacity: 0; } 36.53%, 99% { opacity: 1; } 100% { opacity: 0; } }.l3 { animation: app3 14.0s infinite; }@keyframes cov3 { 0%, 36.43% { transform: translateX(0); } 38.57%, 100% { transform: translateX(16.8px); } }.c3 { animation: cov3 14.0s steps(2, end) infinite; }@keyframes cur3 { 0%, 36.43% { opacity: 0; } 36.53%, 40.0% { opacity: 1; } 40.1%, 100% { opacity: 0; } }.cr3 { animation: cov3 14.0s steps(2, end) infinite, cur3 14.0s infinite; }@keyframes out3_0 { 0%, 40.0% { opacity: 0; } 40.1%, 99% { opacity: 1; } 100% { opacity: 0; } }.o3_0 { animation: out3_0 14.0s infinite; }@keyframes app4 { 0%, 43.57% { opacity: 0; } 43.67%, 99% { opacity: 1; } 100% { opacity: 0; } }.l4 { animation: app4 14.0s infinite; }@keyframes cov4 { 0%, 43.57% { transform: translateX(0); } 56.07%, 100% { transform: translateX(260.40000000000003px); } }.c4 { animation: cov4 14.0s steps(31, end) infinite; }@keyframes cur4 { 0%, 43.57% { opacity: 0; } 43.67%, 57.5% { opacity: 1; } 57.6%, 100% { opacity: 0; } }.cr4 { animation: cov4 14.0s steps(31, end) infinite, cur4 14.0s infinite; }@keyframes out4_0 { 0%, 57.5% { opacity: 0; } 57.6%, 99% { opacity: 1; } 100% { opacity: 0; } }.o4_0 { animation: out4_0 14.0s infinite; }@keyframes app5 { 0%, 61.07% { opacity: 0; } 61.17%, 99% { opacity: 1; } 100% { opacity: 0; } }.l5 { animation: app5 14.0s infinite; }@keyframes cov5 { 0%, 61.07% { transform: translateX(0); } 73.57%, 100% { transform: translateX(260.40000000000003px); } }.c5 { animation: cov5 14.0s steps(31, end) infinite; }@keyframes cur5 { 0%, 61.07% { opacity: 0; } 61.17%, 75.0% { opacity: 1; } 75.1%, 100% { opacity: 0; } }.cr5 { animation: cov5 14.0s steps(31, end) infinite, cur5 14.0s infinite; }@keyframes out5_0 { 0%, 75.0% { opacity: 0; } 75.1%, 99% { opacity: 1; } 100% { opacity: 0; } }.o5_0 { animation: out5_0 14.0s infinite; }@keyframes app6 { 0%, 78.57% { opacity: 0; } 78.66999999999999%, 99% { opacity: 1; } 100% { opacity: 0; } }.l6 { animation: app6 14.0s infinite; }@keyframes cov6 { 0%, 78.57% { transform: translateX(0); } 85.36%, 100% { transform: translateX(126.0px); } }.c6 { animation: cov6 14.0s steps(15, end) infinite; }@keyframes cur6 { 0%, 78.57% { opacity: 0; } 78.66999999999999%, 99% { opacity: 1; } 100% { opacity: 0; } }.cr6 { animation: cov6 14.0s steps(15, end) infinite, cur6 14.0s infinite; }
+    </style>
+  </defs>
+  <rect class="bg" width="700" height="450" rx="10" ry="10"/>
+  <path class="bar" d="M0 10 C0 4.477 4.477 0 10 0 L690 0 C695.523 0 700 4.477 700 10 L700 35 L0 35 Z"/>
+  <circle class="dot-r" cx="20" cy="18" r="6"/>
+  <circle class="dot-y" cx="40" cy="18" r="6"/>
+  <circle class="dot-g" cx="60" cy="18" r="6"/>
+  <g class="txt" transform="translate(20, 65)">
+    <g class="l0">
+  <text y="0"><tspan class="prompt">/home $</tspan> <tspan class="cmd">whoami</tspan></text>
+  <rect x="70" y="-14" width="400" height="18" fill="#0d1117" class="c0"/>
+  <rect x="70" y="-13" width="8" height="16" fill="#c9d1d9" class="cr0"/>
+</g>
+  <text y="24" class="out o0_0">onlyVishesh</text>
+<g class="l1">
+  <text y="48"><tspan class="prompt">/home $</tspan> <tspan class="cmd">cat about.txt</tspan></text>
+  <rect x="70" y="34" width="400" height="18" fill="#0d1117" class="c1"/>
+  <rect x="70" y="35" width="8" height="16" fill="#c9d1d9" class="cr1"/>
+</g>
+  <text y="72" class="out o1_0">Full-Stack Software Engineer | AI Integrator | Open Source Contributor</text>
+  <text y="96" class="out o1_1">Tech Stack: Python | Java | TypeScript | React | Spring | Node</text>
+  <text y="120" class="out o1_2">Core Maintainer @FOSSCU | Open Source Lover</text>
+<g class="l2">
+  <text y="144"><tspan class="prompt">/home $</tspan> <tspan class="cmd">cd ~/projects</tspan></text>
+  <rect x="70" y="130" width="400" height="18" fill="#0d1117" class="c2"/>
+  <rect x="70" y="131" width="8" height="16" fill="#c9d1d9" class="cr2"/>
+</g>
+<g class="l3">
+  <text y="176"><tspan class="prompt">/home/projects $</tspan> <tspan class="cmd">ls</tspan></text>
+  <rect x="145" y="162" width="400" height="18" fill="#0d1117" class="c3"/>
+  <rect x="145" y="163" width="8" height="16" fill="#c9d1d9" class="cr3"/>
+</g>
+  <text y="200" class="out o3_0">Agentic-Workflows  United-Air  Devroot</text>
+<g class="l4">
+  <text y="224"><tspan class="prompt">/home $</tspan> <tspan class="cmd">github-stats --user onlyVishesh</tspan></text>
+  <rect x="70" y="210" width="400" height="18" fill="#0d1117" class="c4"/>
+  <rect x="70" y="211" width="8" height="16" fill="#c9d1d9" class="cr4"/>
+</g>
+  <text y="248" class="out o4_0">⭐ 2000+ Total Contributors</text>
+<g class="l5">
+  <text y="272"><tspan class="prompt">/home $</tspan> <tspan class="cmd">cd ~/connect &amp;&amp; cat connect.txt</tspan></text>
+  <rect x="70" y="258" width="400" height="18" fill="#0d1117" class="c5"/>
+  <rect x="70" y="259" width="8" height="16" fill="#c9d1d9" class="cr5"/>
+</g>
+  <text y="296" class="out o5_0">🔗 Connect: github.com/onlyVishesh</text>
+<g class="l6">
+  <text y="320"><tspan class="prompt">/home/connect $</tspan> <tspan class="cmd">cd .. &amp;&amp; clear</tspan></text>
+  <rect x="140" y="306" width="400" height="18" fill="#0d1117" class="c6"/>
+  <rect x="140" y="307" width="8" height="16" fill="#c9d1d9" class="cr6"/>
+</g>
+  </g>
+</svg>
