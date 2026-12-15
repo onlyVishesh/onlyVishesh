@@ -30,6 +30,14 @@ Whether it's crafting slick UIs with React and Next.js, or architecting microser
 
 ---
 
+### [BuildRound](https://www.buildround.in/?utm_source=github&utm_medium=referral&utm_campaign=profile)
+
+I’m building a place to practice system design and machine coding. Sketch the design, implement it in the browser and test what happens when two customers try to book the same seat.
+
+[Try a project](https://www.buildround.in/guides?utm_source=github&utm_medium=referral&utm_campaign=profile) · [Seven-day practice plan and mock interview](https://github.com/onlyVishesh/system-design-machine-coding-interview)
+
+---
+
 ### Stack & Tools
 
 <br/>
